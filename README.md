@@ -26,7 +26,7 @@ const rickyfrdy = {
 <a href="https://github.com/rickyfriady/cicd-toolkit"><img src="./assets/cicd-toolkit.svg" width="412" alt="cicd-toolkit: Reusable CI/CD pipelines with automated review" /></a>
 <a href="https://github.com/rickyfriady/snake-vue"><img src="./assets/snake-vue.svg" width="412" alt="snake-vue: The classic Snake game" /></a>
 
-**Live:** [portfolio](https://rickyfrdy-web.vercel.app) · [snake game](https://snake-vue.vercel.app)<br />
+**Live:** [portfolio](https://rickyfrdy.my.id) · [snake game](https://snake-vue.vercel.app)<br />
 **Earlier:** [react-booking-app](https://github.com/rickyfriady/react-booking-app) · [rest-api](https://github.com/rickyfriady/rest-api) · [allukyydev-homepage](https://github.com/rickyfriady/allukyydev-homepage) · [parallax-tailwind](https://github.com/rickyfriady/parallax-tailwind)
 
 </div>
